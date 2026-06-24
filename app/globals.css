@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --sky: #f0f4ff;
+  --ink: #1c1a17;
+  --copper: #c4784a;
+  --cream: #e8e0d0;
+}
+
+html {
+  /* GSAP ScrollTrigger drives scrolling; keep native behavior */
+  scroll-behavior: auto;
+  -webkit-text-size-adjust: 100%;
+  background-color: var(--sky);
+}
+
+body {
+  background-color: var(--sky);
+  color: var(--ink);
+  font-feature-settings: "kern";
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Anchor offset so fixed navbar doesn't cover section headers */
+section[id] {
+  scroll-margin-top: 88px;
+}
+
+/* Thin, premium scrollbar */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--sky); }
+::-webkit-scrollbar-thumb {
+  background: #cfd8ee;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--copper); }

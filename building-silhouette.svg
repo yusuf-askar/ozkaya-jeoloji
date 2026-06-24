@@ -1,0 +1,96 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <mask id="windowMask">
+      <rect x="270" y="80" width="260" height="460" fill="white"/>
+      <!-- 5 columns, 9 rows of windows -->
+      <!-- Columns x: 300, 342, 384, 426, 468 (width 26) -->
+      <!-- Rows y starting 140, step 44, height 28 -->
+      <g fill="black">
+        <!-- Floor 1 -->
+        <rect x="300" y="140" width="26" height="28"/>
+        <rect x="342" y="140" width="26" height="28"/>
+        <rect x="384" y="140" width="26" height="28"/>
+        <rect x="426" y="140" width="26" height="28"/>
+        <rect x="468" y="140" width="26" height="28"/>
+        <!-- Floor 2 -->
+        <rect x="300" y="184" width="26" height="28"/>
+        <rect x="342" y="184" width="26" height="28"/>
+        <rect x="384" y="184" width="26" height="28"/>
+        <rect x="426" y="184" width="26" height="28"/>
+        <rect x="468" y="184" width="26" height="28"/>
+        <!-- Floor 3 -->
+        <rect x="300" y="228" width="26" height="28"/>
+        <rect x="342" y="228" width="26" height="28"/>
+        <rect x="384" y="228" width="26" height="28"/>
+        <rect x="426" y="228" width="26" height="28"/>
+        <rect x="468" y="228" width="26" height="28"/>
+        <!-- Floor 4 -->
+        <rect x="300" y="272" width="26" height="28"/>
+        <rect x="342" y="272" width="26" height="28"/>
+        <rect x="384" y="272" width="26" height="28"/>
+        <rect x="426" y="272" width="26" height="28"/>
+        <rect x="468" y="272" width="26" height="28"/>
+        <!-- Floor 5 -->
+        <rect x="300" y="316" width="26" height="28"/>
+        <rect x="342" y="316" width="26" height="28"/>
+        <rect x="384" y="316" width="26" height="28"/>
+        <rect x="426" y="316" width="26" height="28"/>
+        <rect x="468" y="316" width="26" height="28"/>
+        <!-- Floor 6 -->
+        <rect x="300" y="360" width="26" height="28"/>
+        <rect x="342" y="360" width="26" height="28"/>
+        <rect x="384" y="360" width="26" height="28"/>
+        <rect x="426" y="360" width="26" height="28"/>
+        <rect x="468" y="360" width="26" height="28"/>
+        <!-- Floor 7 -->
+        <rect x="300" y="404" width="26" height="28"/>
+        <rect x="342" y="404" width="26" height="28"/>
+        <rect x="384" y="404" width="26" height="28"/>
+        <rect x="426" y="404" width="26" height="28"/>
+        <rect x="468" y="404" width="26" height="28"/>
+        <!-- Floor 8 -->
+        <rect x="300" y="448" width="26" height="28"/>
+        <rect x="342" y="448" width="26" height="28"/>
+        <rect x="384" y="448" width="26" height="28"/>
+        <rect x="426" y="448" width="26" height="28"/>
+        <rect x="468" y="448" width="26" height="28"/>
+        <!-- Floor 9 -->
+        <rect x="300" y="492" width="26" height="28"/>
+        <rect x="342" y="492" width="26" height="28"/>
+        <rect x="384" y="492" width="26" height="28"/>
+        <rect x="426" y="492" width="26" height="28"/>
+        <rect x="468" y="492" width="26" height="28"/>
+      </g>
+    </mask>
+  </defs>
+
+  <!-- Building: 9 floors, regular window grid, flat rooftop -->
+  <!-- Window grid is a true transparent cutout via the mask -->
+  <g id="building" fill="#1C1A17" mask="url(#windowMask)">
+    <!-- Main tower body -->
+    <rect x="280" y="120" width="240" height="420"/>
+    <!-- Flat rooftop parapet -->
+    <rect x="270" y="108" width="260" height="16"/>
+    <!-- Small rooftop housing -->
+    <rect x="430" y="80" width="50" height="32"/>
+  </g>
+
+  <!-- 15 irregular debris/rubble fragments scattered around the building -->
+  <g id="debris" fill="#1C1A17">
+    <polygon id="debris-1"  points="120,540 148,532 160,552 134,560 116,554"/>
+    <polygon id="debris-2"  points="200,560 224,548 246,562 232,578 206,576"/>
+    <polygon id="debris-3"  points="540,548 566,540 588,556 570,572 546,566"/>
+    <polygon id="debris-4"  points="620,560 650,552 666,572 642,582 618,574"/>
+    <polygon id="debris-5"  points="70,500 92,490 108,506 96,520 74,516"/>
+    <polygon id="debris-6"  points="690,510 716,502 730,520 712,532 688,524"/>
+    <polygon id="debris-7"  points="160,512 182,506 192,524 172,532 156,524"/>
+    <polygon id="debris-8"  points="600,508 620,500 636,514 622,528 602,522"/>
+    <polygon id="debris-9"  points="260,572 286,564 300,580 280,590 258,584"/>
+    <polygon id="debris-10" points="470,566 494,558 512,572 494,584 470,580"/>
+    <polygon id="debris-11" points="100,470 118,464 128,478 114,488 98,482"/>
+    <polygon id="debris-12" points="700,470 720,462 734,476 718,488 700,480"/>
+    <polygon id="debris-13" points="350,576 372,570 384,584 366,592 348,586"/>
+    <polygon id="debris-14" points="410,572 430,566 444,580 426,588 408,582"/>
+    <polygon id="debris-15" points="40,556 62,548 76,564 58,576 38,568"/>
+  </g>
+</svg>
